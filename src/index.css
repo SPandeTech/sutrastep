@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import "@fontsource/nunito/latin-400.css";
+@import "@fontsource/nunito/latin-600.css";
+@import "@fontsource/nunito/latin-700.css";
+@import "@fontsource/nunito/latin-800.css";
+@import "@fontsource/noto-sans-devanagari/devanagari-400.css";
+@import "@fontsource/noto-sans-devanagari/devanagari-500.css";
+@import "@fontsource/noto-sans-devanagari/devanagari-600.css";
+@import "@fontsource/noto-sans-devanagari/devanagari-700.css";
+@import "@fontsource/noto-sans-devanagari/latin-400.css";
+@import "@fontsource/noto-sans-devanagari/latin-700.css";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-deva: "Noto Sans Devanagari", "Nunito", sans-serif;
+  --color-canvas: #fff7ee;
+  --color-ink: #3b2416;
+  --color-muted: #8a6a55;
+  --color-saffron: #e07a3d;
+  --color-terracotta: #c4512c;
+  --color-deep: #8c3418;
+  --color-gold: #e8b15a;
+  --color-leaf: #2f8a52;
+  --color-leaf-soft: #e5f6eb;
+  --color-rose: #c44536;
+  --color-rose-soft: #fdecea;
+  --color-card: #fffdf9;
+  --color-line: #f0d3b8;
+  --color-chip: #fff1e2;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, #ffe8d2 0%, transparent 42%),
+    var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.deva {
+  font-family: var(--font-deva);
+  line-height: 1.45;
+  font-feature-settings: "kern";
+}
+
+.safe-bottom {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+.safe-nav {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

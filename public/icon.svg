@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      @font-face {
+        font-family: "Noto Sans Devanagari";
+        src: url("file:///usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf");
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#C4512C"/>
+  <circle cx="256" cy="248" r="156" fill="#FFF7EE"/>
+  <text x="256" y="292" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="168" font-weight="700" fill="#C4512C">सू</text>
+  <circle cx="168" cy="392" r="14" fill="#E8B15A"/>
+  <circle cx="256" cy="408" r="14" fill="#E07A3D"/>
+  <circle cx="344" cy="392" r="14" fill="#E8B15A"/>
+</svg>
